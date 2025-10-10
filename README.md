@@ -195,3 +195,5 @@ This repository is MIT licensed.
 - [Unity-UI-SDF](https://github.com/BlenMiner/Unity-UI-SDF) created by [BlenMiner](https://github.com/BlenMiner)
 - [distfunctions2d](https://iquilezles.org/articles/distfunctions2d/)
 - [liquidglass](https://www.shadertoy.com/view/wccSDf)
+
+<!-- Auto-update: 2025-10-10T18:18:21.570985 -->
